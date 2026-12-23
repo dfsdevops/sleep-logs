@@ -2,6 +2,8 @@
 
 A client-side web app for logging daily sleep data using the Consensus Sleep Diary format. Designed to help patients track sleep patterns and share printed summaries with their healthcare provider.
 
+**[Open the Sleep Diary](https://sleep-diary.dfsdevops.com/#log)** — hosted on GitHub Pages.
+
 ## Features
 
 - **Complete Consensus Sleep Diary questionnaire** — all 15 standard questions (1–15), including sub-questions
@@ -14,7 +16,7 @@ A client-side web app for logging daily sleep data using the Consensus Sleep Dia
 
 ## How to use
 
-Open `index.html` directly in any modern browser — no installation or server needed.
+Visit the [hosted app](https://sleep-diary.dfsdevops.com/#log) or open `index.html` directly in any modern browser — no installation or server needed.
 
 ### Logging entries
 
